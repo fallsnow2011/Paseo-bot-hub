@@ -1,0 +1,15 @@
+{
+  "id": "bot-hub",
+  "name": "Bot Hub",
+  "description": "Cross-server Bot control hub with layered Markdown memory, Needs You inbox, War Room project board, scheduled watchers, and multi-host dispatch.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.20.2"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "Bot 总控台",
+      "description": "跨服务器 Bot 总控台插件：支持分层 Markdown 记忆、Needs You 全局收件箱、跨机项目作战室与自主定时盯盘/夜间自动修复。"
+    }
+  }
+}
