@@ -2,7 +2,12 @@
   "id": "bot-hub",
   "name": "Bot Hub",
   "description": "Cross-server Bot control hub with layered Markdown memory, Needs You inbox, War Room project board, scheduled watchers, and multi-host dispatch.",
-  "media": [],
+  "media": [
+    "https://raw.githubusercontent.com/fallsnow2011/Paseo-bot-hub/main/docs/bots-hosts.png",
+    "https://raw.githubusercontent.com/fallsnow2011/Paseo-bot-hub/main/docs/war-room.png",
+    "https://raw.githubusercontent.com/fallsnow2011/Paseo-bot-hub/main/docs/schedules.png",
+    "https://raw.githubusercontent.com/fallsnow2011/Paseo-bot-hub/main/docs/needs-you.png"
+  ],
   "requirements": {
     "paseo": ">=0.20.2"
   },

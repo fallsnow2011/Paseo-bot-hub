@@ -6,6 +6,16 @@
 >
 > **Cross-server, cross-project Bot control hub for Paseo**: Unifies repositories across servers, a subagent-filtered Needs You inbox, a Bot-grouped Project War Room, **delayed GPU watchers & bounded overnight auto-fix**, live provider/model/thinking switching, and anti-pollution layered Markdown memory.
 
+### 界面预览 / Screenshots
+
+| Control Bots & Avatars | Cross-Server War Room |
+| :---: | :---: |
+| ![Control Bots](docs/bots-hosts.png) | ![War Room](docs/war-room.png) |
+
+| Autonomous Watchers & Schedules | Needs You Inbox |
+| :---: | :---: |
+| ![Schedules](docs/schedules.png) | ![Needs You](docs/needs-you.png) |
+
 ---
 
 <a id="zh-cn"></a>
